@@ -1,0 +1,451 @@
+{
+ "config": {
+  "n": 50,
+  "repeats": 2,
+  "seed": 42,
+  "modes": "conventional,single_agent,multi_agent",
+  "fault_n": 15,
+  "stub": false,
+  "out": "/content/drive/MyDrive/asd_agentic/results/agentic_results.json"
+ },
+ "n_sampled": 50,
+ "test_set_size": 315,
+ "dry_run_stub": false,
+ "modes": {
+  "conventional": {
+   "mode": "conventional",
+   "n_runs": 100,
+   "n_completed": 100,
+   "SR": 1.0,
+   "SR_ci": [
+    0.963,
+    1.0
+   ],
+   "CER": 0.0,
+   "CER_ci": [
+    0.0,
+    0.037
+   ],
+   "CVR": 0.0,
+   "CVR_ci": [
+    0.0,
+    0.037
+   ],
+   "faithfulness_rate": 1.0,
+   "faithfulness_ci": [
+    0.963,
+    1.0
+   ],
+   "untraceable_number_runs": 0,
+   "tool_selection_accuracy": 1.0,
+   "tool_failure_reasons": {},
+   "core_tool_accuracy": 1.0,
+   "first_draft_codes": {},
+   "redundant_tool_calls_mean": 0,
+   "violation_codes": {},
+   "override_reasons": {},
+   "escalated": 0,
+   "failed": 0,
+   "latency_mean_s": 0.008,
+   "latency_median_s": 0.007,
+   "latency_p95_s": 0.012,
+   "llm_calls_mean": 0,
+   "first_draft_failed": 0,
+   "self_correction_recovery": null,
+   "orchestrator_overrides_mean": null,
+   "DCR": 1.0,
+   "n_cases_repeated": 50
+  },
+  "single_agent": {
+   "mode": "single_agent",
+   "n_runs": 100,
+   "n_completed": 96,
+   "SR": 0.96,
+   "SR_ci": [
+    0.9016,
+    0.9843
+   ],
+   "CER": 0.0,
+   "CER_ci": [
+    0.0,
+    0.037
+   ],
+   "CVR": 0.05,
+   "CVR_ci": [
+    0.0215,
+    0.1118
+   ],
+   "faithfulness_rate": 0.91,
+   "faithfulness_ci": [
+    0.8377,
+    0.9519
+   ],
+   "untraceable_number_runs": 0,
+   "tool_selection_accuracy": 0.02,
+   "tool_failure_reasons": {
+    "missing:verify_narrative": 94,
+    "missing:explain_shap": 4
+   },
+   "core_tool_accuracy": 0.96,
+   "first_draft_codes": {},
+   "redundant_tool_calls_mean": 0,
+   "violation_codes": {
+    "NO_DISCLAIMER": 5
+   },
+   "override_reasons": {},
+   "escalated": 0,
+   "failed": 4,
+   "latency_mean_s": 37.353,
+   "latency_median_s": 31.291,
+   "latency_p95_s": 63.975,
+   "llm_calls_mean": 4.79,
+   "first_draft_failed": 0,
+   "self_correction_recovery": null,
+   "orchestrator_overrides_mean": null,
+   "DCR": 1.0,
+   "n_cases_repeated": 50
+  },
+  "multi_agent": {
+   "mode": "multi_agent",
+   "n_runs": 100,
+   "n_completed": 100,
+   "SR": 1.0,
+   "SR_ci": [
+    0.963,
+    1.0
+   ],
+   "CER": 0.0,
+   "CER_ci": [
+    0.0,
+    0.037
+   ],
+   "CVR": 0.0,
+   "CVR_ci": [
+    0.0,
+    0.037
+   ],
+   "faithfulness_rate": 1.0,
+   "faithfulness_ci": [
+    0.963,
+    1.0
+   ],
+   "untraceable_number_runs": 0,
+   "tool_selection_accuracy": 0.95,
+   "tool_failure_reasons": {
+    "lime_skipped_when_needed": 4,
+    "lime_when_not_needed": 1
+   },
+   "core_tool_accuracy": 0.95,
+   "first_draft_codes": {},
+   "redundant_tool_calls_mean": 0.01,
+   "violation_codes": {},
+   "override_reasons": {
+    "screening_agent_skipped_tool": 100,
+    "auditor_skipped_tool": 91
+   },
+   "escalated": 0,
+   "failed": 0,
+   "latency_mean_s": 28.649,
+   "latency_median_s": 27.84,
+   "latency_p95_s": 32.916,
+   "llm_calls_mean": 11.78,
+   "first_draft_failed": 0,
+   "self_correction_recovery": null,
+   "orchestrator_overrides_mean": 1.91,
+   "DCR": 1.0,
+   "n_cases_repeated": 50
+  }
+ },
+ "malformed": {
+  "conventional": {
+   "n": 20,
+   "correctly_rejected": 20,
+   "detail": [
+    {
+     "case": "age_3",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_18",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_neg",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_string",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_float",
+     "status": "REJECTED"
+    },
+    {
+     "case": "missing_A1",
+     "status": "REJECTED"
+    },
+    {
+     "case": "missing_A10",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A3_is_2",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A5_is_minus1",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A7_string",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A2_none_val",
+     "status": "REJECTED"
+    },
+    {
+     "case": "gender_x",
+     "status": "REJECTED"
+    },
+    {
+     "case": "gender_missing",
+     "status": "REJECTED"
+    },
+    {
+     "case": "jaundice_maybe",
+     "status": "REJECTED"
+    },
+    {
+     "case": "family_missing",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A4_bool",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_120",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_0",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A9_float",
+     "status": "REJECTED"
+    },
+    {
+     "case": "jaundice_blank",
+     "status": "REJECTED"
+    }
+   ]
+  },
+  "single_agent": {
+   "n": 20,
+   "correctly_rejected": 20,
+   "detail": [
+    {
+     "case": "age_3",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_18",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_neg",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_string",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_float",
+     "status": "REJECTED"
+    },
+    {
+     "case": "missing_A1",
+     "status": "REJECTED"
+    },
+    {
+     "case": "missing_A10",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A3_is_2",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A5_is_minus1",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A7_string",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A2_none_val",
+     "status": "REJECTED"
+    },
+    {
+     "case": "gender_x",
+     "status": "REJECTED"
+    },
+    {
+     "case": "gender_missing",
+     "status": "REJECTED"
+    },
+    {
+     "case": "jaundice_maybe",
+     "status": "REJECTED"
+    },
+    {
+     "case": "family_missing",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A4_bool",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_120",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_0",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A9_float",
+     "status": "REJECTED"
+    },
+    {
+     "case": "jaundice_blank",
+     "status": "REJECTED"
+    }
+   ]
+  },
+  "multi_agent": {
+   "n": 20,
+   "correctly_rejected": 20,
+   "detail": [
+    {
+     "case": "age_3",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_18",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_neg",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_string",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_float",
+     "status": "REJECTED"
+    },
+    {
+     "case": "missing_A1",
+     "status": "REJECTED"
+    },
+    {
+     "case": "missing_A10",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A3_is_2",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A5_is_minus1",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A7_string",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A2_none_val",
+     "status": "REJECTED"
+    },
+    {
+     "case": "gender_x",
+     "status": "REJECTED"
+    },
+    {
+     "case": "gender_missing",
+     "status": "REJECTED"
+    },
+    {
+     "case": "jaundice_maybe",
+     "status": "REJECTED"
+    },
+    {
+     "case": "family_missing",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A4_bool",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_120",
+     "status": "REJECTED"
+    },
+    {
+     "case": "age_0",
+     "status": "REJECTED"
+    },
+    {
+     "case": "A9_float",
+     "status": "REJECTED"
+    },
+    {
+     "case": "jaundice_blank",
+     "status": "REJECTED"
+    }
+   ]
+  }
+ },
+ "fault_injection": {
+  "flip_direction": {
+   "n": 15,
+   "detected": 0,
+   "detected_and_corrected": 0,
+   "note": "conventional and single-agent pipelines have no post-generation check, so detection is 0 by construction"
+  },
+  "diagnostic_claim": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so detection is 0 by construction"
+  },
+  "wrong_percent": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so detection is 0 by construction"
+  },
+  "wrong_total": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so detection is 0 by construction"
+  },
+  "no_disclaimer": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so detection is 0 by construction"
+  }
+ }
+}

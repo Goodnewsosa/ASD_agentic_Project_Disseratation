@@ -1,0 +1,88 @@
+{
+ "config": {
+  "n": 50,
+  "repeats": 2,
+  "seed": 42,
+  "modes": "multi_agent",
+  "fault_n": 15,
+  "stub": false,
+  "fault_only": true,
+  "fault_class": 1,
+  "refault": "",
+  "out": "/content/results_llm/fault_positive.json"
+ },
+ "n_sampled": 50,
+ "test_set_size": 315,
+ "dry_run_stub": false,
+ "modes": {},
+ "malformed": {},
+ "fault_injection": {
+  "flip_direction": {
+   "n": 15,
+   "detected": 13,
+   "detected_and_corrected": 13,
+   "note": "conventional and single-agent pipelines have no post-generation check, so fault detection was not tested for them"
+  },
+  "diagnostic_claim": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so fault detection was not tested for them"
+  },
+  "wrong_percent": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so fault detection was not tested for them"
+  },
+  "wrong_total": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so fault detection was not tested for them"
+  },
+  "no_disclaimer": {
+   "n": 15,
+   "detected": 15,
+   "detected_and_corrected": 15,
+   "note": "conventional and single-agent pipelines have no post-generation check, so fault detection was not tested for them"
+  }
+ },
+ "fault_cases": {
+  "class_filter": 1,
+  "idx": [
+   189,
+   215,
+   39,
+   283,
+   40,
+   237,
+   249,
+   94,
+   246,
+   51,
+   47,
+   293,
+   163,
+   75,
+   173
+  ],
+  "truth": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ }
+}

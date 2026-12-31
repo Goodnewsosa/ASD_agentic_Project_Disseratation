@@ -1,0 +1,6 @@
+{
+ "healthy": "COMPLETED",
+ "predict_risk_fails": "TOOL_ERROR",
+ "explain_shap_fails": "TOOL_ERROR",
+ "recovers_next_request": "COMPLETED"
+}

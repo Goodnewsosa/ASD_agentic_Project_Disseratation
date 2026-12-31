@@ -1,0 +1,60 @@
+{
+  "stages": [
+    [
+      "S0 combined file loaded",
+      6075
+    ],
+    [
+      "S1 ages 4-17",
+      1816
+    ],
+    [
+      "S2 encoded, complete cases",
+      1816
+    ],
+    [
+      "S3 exact duplicates removed (242)",
+      1574
+    ],
+    [
+      "S4a training set",
+      1259
+    ],
+    [
+      "S4b test set (untouched, no resampling)",
+      315
+    ]
+  ],
+  "classes_full": {
+    "0": 853,
+    "1": 721
+  },
+  "classes_train": {
+    "0": 682,
+    "1": 577
+  },
+  "classes_test": {
+    "0": 171,
+    "1": 144
+  },
+  "train_test_overlap_rows": 0,
+  "dupes_removed": 242,
+  "age_group_vs_class": {
+    "0": {
+      "4-11": 538,
+      "12-17": 315
+    },
+    "1": {
+      "4-11": 422,
+      "12-17": 299
+    }
+  },
+  "label_equals_rule_age>=4_and_aq10>=7": 1.0,
+  "label_equals_published_cutoff_aq10>=6": 0.8602287166454892,
+  "ORIGINAL_NO_DEDUPE": {
+    "n": 1816,
+    "train": 1452,
+    "test": 364,
+    "test_rows_identical_to_a_train_row": 70
+  }
+}

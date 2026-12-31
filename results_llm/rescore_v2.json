@@ -1,0 +1,72 @@
+{
+ "conventional": {
+  "runs": 100,
+  "completed": 100,
+  "faithful_v2": 100,
+  "faithfulness_v2": 1.0,
+  "codes_v2": {},
+  "flagged": []
+ },
+ "single_agent": {
+  "runs": 100,
+  "completed": 96,
+  "faithful_v2": 90,
+  "faithfulness_v2": 0.9,
+  "codes_v2": {
+   "NO_DISCLAIMER": 5,
+   "UNSUPPORTED_DRIVER": 1
+  },
+  "flagged": [
+   [
+    34,
+    0,
+    [
+     "NO_DISCLAIMER"
+    ]
+   ],
+   [
+    280,
+    0,
+    [
+     "NO_DISCLAIMER"
+    ]
+   ],
+   [
+    71,
+    0,
+    [
+     "UNSUPPORTED_DRIVER"
+    ]
+   ],
+   [
+    34,
+    1,
+    [
+     "NO_DISCLAIMER"
+    ]
+   ],
+   [
+    285,
+    1,
+    [
+     "NO_DISCLAIMER"
+    ]
+   ],
+   [
+    23,
+    1,
+    [
+     "NO_DISCLAIMER"
+    ]
+   ]
+  ]
+ },
+ "multi_agent": {
+  "runs": 100,
+  "completed": 100,
+  "faithful_v2": 100,
+  "faithfulness_v2": 1.0,
+  "codes_v2": {},
+  "flagged": []
+ }
+}

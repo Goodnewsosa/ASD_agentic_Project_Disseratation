@@ -1,0 +1,173 @@
+{
+ "mode": "multi_agent",
+ "stub": false,
+ "n_requests": 20,
+ "n_http_ok": 20,
+ "n_completed": 20,
+ "wall_mean_s": 27.46,
+ "wall_median_s": 26.66,
+ "wall_p95_s": 39.04,
+ "wall_max_s": 42.6,
+ "rows": [
+  {
+   "idx": 196,
+   "http_status": 200,
+   "wall_s": 25.01,
+   "server_s": 25.007,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 159,
+   "http_status": 200,
+   "wall_s": 22.958,
+   "server_s": 22.956,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 299,
+   "http_status": 200,
+   "wall_s": 25.591,
+   "server_s": 25.587,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 180,
+   "http_status": 200,
+   "wall_s": 26.784,
+   "server_s": 26.782,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 137,
+   "http_status": 200,
+   "wall_s": 27.091,
+   "server_s": 27.087,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 122,
+   "http_status": 200,
+   "wall_s": 25.635,
+   "server_s": 25.631,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 254,
+   "http_status": 200,
+   "wall_s": 23.607,
+   "server_s": 23.605,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 247,
+   "http_status": 200,
+   "wall_s": 23.876,
+   "server_s": 23.872,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 175,
+   "http_status": 200,
+   "wall_s": 28.357,
+   "server_s": 28.354,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 146,
+   "http_status": 200,
+   "wall_s": 25.176,
+   "server_s": 25.174,
+   "status": "COMPLETED",
+   "label": "No ASD risk detected"
+  },
+  {
+   "idx": 25,
+   "http_status": 200,
+   "wall_s": 28.839,
+   "server_s": 28.836,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 267,
+   "http_status": 200,
+   "wall_s": 27.55,
+   "server_s": 27.548,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 72,
+   "http_status": 200,
+   "wall_s": 28.835,
+   "server_s": 28.833,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 63,
+   "http_status": 200,
+   "wall_s": 26.536,
+   "server_s": 26.534,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 157,
+   "http_status": 200,
+   "wall_s": 24.635,
+   "server_s": 24.632,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 245,
+   "http_status": 200,
+   "wall_s": 26.879,
+   "server_s": 26.875,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 171,
+   "http_status": 200,
+   "wall_s": 42.596,
+   "server_s": 42.593,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 256,
+   "http_status": 200,
+   "wall_s": 38.857,
+   "server_s": 38.852,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 289,
+   "http_status": 200,
+   "wall_s": 23.196,
+   "server_s": 23.191,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  },
+  {
+   "idx": 168,
+   "http_status": 200,
+   "wall_s": 27.195,
+   "server_s": 27.193,
+   "status": "COMPLETED",
+   "label": "ASD risk detected"
+  }
+ ]
+}

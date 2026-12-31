@@ -1,0 +1,164 @@
+{
+  "A_all_features": {
+    "best_params": {
+      "max_depth": null,
+      "min_samples_split": 2,
+      "n_estimators": 50
+    },
+    "cv_f1": 1.0,
+    "test": {
+      "n": 470,
+      "accuracy": 1.0,
+      "acc_ci95": [
+        0.9919,
+        1.0
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "tn": 326,
+      "fp": 0,
+      "fn": 0,
+      "tp": 144
+    }
+  },
+  "baseline_rule_aq10>=7": {
+    "n": 470,
+    "accuracy": 1.0,
+    "acc_ci95": [
+      0.9919,
+      1.0
+    ],
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 326,
+    "fp": 0,
+    "fn": 0,
+    "tp": 144
+  },
+  "baseline_majority_class": {
+    "accuracy": 0.6936
+  },
+  "baseline_aq10_total>=6_only": {
+    "n": 470,
+    "accuracy": 0.7447,
+    "acc_ci95": [
+      0.7034,
+      0.782
+    ],
+    "precision": 0.5455,
+    "recall": 1.0,
+    "f1": 0.7059,
+    "roc_auc": 0.816,
+    "tn": 206,
+    "fp": 120,
+    "fn": 0,
+    "tp": 144
+  },
+  "B_without_aq10_total": {
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "n_estimators": 50
+    },
+    "cv_f1": 0.9406,
+    "test": {
+      "n": 470,
+      "accuracy": 0.966,
+      "acc_ci95": [
+        0.9454,
+        0.9789
+      ],
+      "precision": 0.9156,
+      "recall": 0.9792,
+      "f1": 0.9463,
+      "roc_auc": 0.997,
+      "tn": 313,
+      "fp": 13,
+      "fn": 3,
+      "tp": 141
+    }
+  },
+  "C_ages_4_to_17_only": {
+    "best_params": {
+      "max_depth": null,
+      "min_samples_split": 2,
+      "n_estimators": 50
+    },
+    "cv_f1": 1.0,
+    "n_train": 1274,
+    "n_test": 300,
+    "test": {
+      "n": 300,
+      "accuracy": 1.0,
+      "acc_ci95": [
+        0.9874,
+        1.0
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "tn": 156,
+      "fp": 0,
+      "fn": 0,
+      "tp": 144
+    }
+  },
+  "D_items_and_demographics_only": {
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_split": 5,
+      "n_estimators": 200
+    },
+    "cv_f1": 0.8147,
+    "test": {
+      "n": 470,
+      "accuracy": 0.8681,
+      "acc_ci95": [
+        0.8345,
+        0.8957
+      ],
+      "precision": 0.7278,
+      "recall": 0.9097,
+      "f1": 0.8086,
+      "roc_auc": 0.9396,
+      "tn": 277,
+      "fp": 49,
+      "fn": 13,
+      "tp": 131
+    }
+  },
+  "shap": {
+    "n_explained": 470,
+    "base_value": 0.5001,
+    "mean_abs": {
+      "aq10_total": 0.2577,
+      "age": 0.1617,
+      "A3_Score": 0.0455,
+      "A6_Score": 0.0402,
+      "A4_Score": 0.0369,
+      "A5_Score": 0.0302,
+      "A10_Score": 0.0283,
+      "A9_Score": 0.0234,
+      "A8_Score": 0.0144,
+      "A1_Score": 0.011,
+      "A2_Score": 0.0094,
+      "A7_Score": 0.0064,
+      "austim": 0.0031,
+      "gender": 0.0026,
+      "jaundice": 0.0019
+    },
+    "additivity_max_abs_err": 1.609823385706477e-15
+  },
+  "lime_vs_shap": {
+    "n": 470,
+    "top1_agreement": 0.8532,
+    "top3_overlap": 0.7262,
+    "spearman_mean": 0.7812,
+    "seconds": 7.9
+  }
+}

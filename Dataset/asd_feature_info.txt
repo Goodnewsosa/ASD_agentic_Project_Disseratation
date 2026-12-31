@@ -1,0 +1,31 @@
+ASD Children Dataset — Feature Summary
+==================================================
+
+Source file: Autism_Screening_Data_Combined.csv
+Total instances (age 1-17):  2870
+Features:                    15
+Target:                      Class/ASD (1=ASD risk, 0=No risk)
+Train split (80%%):           2296 rows
+Test split  (20%%):           574 rows
+
+Class balance (full children dataset):
+  ASD risk (1): 887
+  No risk  (0): 1983
+
+Model feature vector columns (in order):
+  A1_Score             dtype=int64  range=[0,1]
+  A2_Score             dtype=int64  range=[0,1]
+  A3_Score             dtype=int64  range=[0,1]
+  A4_Score             dtype=int64  range=[0,1]
+  A5_Score             dtype=int64  range=[0,1]
+  A6_Score             dtype=int64  range=[0,1]
+  A7_Score             dtype=int64  range=[0,1]
+  A8_Score             dtype=int64  range=[0,1]
+  A9_Score             dtype=int64  range=[0,1]
+  A10_Score            dtype=int64  range=[0,1]
+  age                  dtype=int64  range=[1,17]
+  aq10_total           dtype=int64  range=[0,10]
+  gender               dtype=int64  range=[0,1]
+  jaundice             dtype=int64  range=[0,1]
+  austim               dtype=int64  range=[0,1]
+  Class/ASD            dtype=int64  range=[0,1]

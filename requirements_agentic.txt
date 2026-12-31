@@ -1,0 +1,10 @@
+crewai==1.15.52
+scikit-learn==1.9.1
+shap==0.54.1
+lime
+pandas
+joblib
+numpy
+fastapi
+uvicorn
+pydantic
